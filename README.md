@@ -17,7 +17,7 @@
 ## Como executar
 
 ```bash
-python app.py
+python src/forca.py
 ```
 
 ## Licença
