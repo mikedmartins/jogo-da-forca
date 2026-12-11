@@ -1,12 +1,29 @@
-<h1 align="center">JOGO DA FORCA</h1>
-<h3>Descrição do Jogo</h3>
-:hammer: Funcionalidades do projeto - Jogo simples onde o objetivo é adivinhar uma palavra secreta selecionada aleatoriamente pelo programa. O jogador pode inserir uma letra em uma caixa de texto e clicar em um botão para verificar se está correta e descobrir em que posição(s) da palavra a letra se encontra. Caso o jogador erre, o jogo irá desenhar uma parte do boneco da forca, até que o boneco esteja completo e o jogo termine. 
-<br><br>
-Código criado com Python.
-<br>
-<b>Arquivo: jogo_da_forca.py</b>
+# Jogo da forca
 
-![Badge Concluído](http://img.shields.io/static/v1?label=STATUS&message=CONCLUÍDO&color=GREEN&style=for-the-badge)
+> Jogo da forca no terminal, em Python: adivinhe a palavra secreta letra por letra antes de acabarem as tentativas.
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 
-<hr>
+## Funcionalidades
+
+- Sorteia uma palavra de uma lista (tema: frutas)
+- Mostra as letras já descobertas e avisa letras repetidas
+- 6 tentativas; o jogo termina na vitória ou ao acabar as tentativas, revelando a palavra
+
+## Tecnologias
+
+- Python 3 (somente biblioteca padrão: `random`)
+
+## Como executar
+
+```bash
+python app.py
+```
+
+## Licença
+
+Distribuído sob a licença MIT. Veja [LICENSE](LICENSE).
+
+---
+
+Feito por [Mike Martins](https://github.com/mikedmartins) · Fortaleza, CE
